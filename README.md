@@ -48,8 +48,5 @@ El script es **repetible**: se puede ejecutar las veces que se quiera sin errore
 ## ▶️ Cómo ejecutarlo
 Abrir `ventas_tech_db.sql` en SSMS (SQL Server Express) y ejecutarlo completo.
 
-## 🔜 Próximos pasos
-En el módulo 5, esta base se usará para cruzar tablas con `JOIN` y analizar cada venta con el nombre del cliente, el producto y la categoría.
-
 ## 🛠️ Herramientas
 SQL Server Express · SSMS · T-SQL (DDL y DML) · Modelado relacional (3NF)
