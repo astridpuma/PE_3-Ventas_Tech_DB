@@ -5,7 +5,9 @@
 -- ══════════════════════════════════════════
 
 -- CONFIGURACIÓN
-USE Ventas_Tech_DB; --Utiliza la Base de Datos creada previamente
+IF DB_ID('Ventas_Tech_DB') IS NULL CREATE DATABASE Ventas_Tech_DB
+GO
+USE Ventas_Tech_DB; 
 GO
 
 -- ── SECCIÓN DDL ──────────────────────────
